@@ -93,6 +93,13 @@ you want to directly contribute to the project by modifying the game code, you
 can create a pull request on GitHub to merge your changes in! See the
 :ref:`pull-request-workflow` page for more information.
 
+.. note::
+
+   With regards to AI-assisted code contributions, these are accepted in pull
+   requests as long as AI was **not** used to write the majority of the
+   contribution. You must disclose if you have used AI tools to either generate
+   code, analyse the existing codebase, to write documentation, etc.
+
 
 Proposing assets
 ----------------
@@ -115,6 +122,14 @@ However you propose the asset, you need to provide the following information:
   <https://creativecommons.org/licenses/by-sa/3.0/>`_.
 * The URL where the asset can be downloaded from. The URL must be publically
   accessible, and it must lead to a trusted website.
+
+.. note::
+
+   Assets created by AI tools, or where AI tools have been used to assist in
+   the creation of the assets, will not be accepted as part of the base game.
+
+   However, assets in this category may be shared on the official community
+   channels as long as the use of AI has been disclosed.
 
 
 .. _GitHub repository: https://github.com/drwhut/tabletop-club
