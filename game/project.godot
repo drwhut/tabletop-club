@@ -11,14 +11,14 @@ config_version=5
 [application]
 
 config/name="Tabletop Club"
-config/description="Copyright (c) 2020-2025 Benjamin 'drwhut' Beddows.
-Copyright (c) 2021-2025 Tabletop Club contributors (see game/CREDITS.txt).
+config/description="Copyright (c) 2020-2027 Benjamin 'drwhut' Beddows.
+Copyright (c) 2021-2027 Tabletop Club contributors (see game/CREDITS.txt).
 
 A free and open source board game simulator, available for Windows, macOS, and Linux."
 config/version="master"
 config/use_custom_user_dir=true
 config/custom_user_dir_name="TabletopClub"
-config/features=PackedStringArray("4.3", "Forward Plus")
+config/features=PackedStringArray("4.8", "Forward Plus")
 boot_splash/bg_color=Color(0, 0, 0, 1)
 boot_splash/show_image=false
 config/icon="res://tabletop_club_icon.png"
@@ -51,12 +51,7 @@ rendering/text_driver="ICU / HarfBuzz / Graphite (Built-in)"
 
 [physics]
 
-3d/run_on_separate_thread=true
 common/physics_jitter_fix=0.0
-3d/physics_engine="GodotPhysics3D"
+3d/physics_engine="Jolt Physics"
 common/physics_interpolation=true
 common/enable_object_picking=false
-
-[rendering]
-
-rendering_device/fallback_to_vulkan=false
