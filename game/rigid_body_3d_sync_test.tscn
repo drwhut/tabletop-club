@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://dy78epfecffjo"]
+
+[sub_resource type="GDScript" id="GDScript_bus8r"]
+script/source = "extends Node3D
+
+func _ready():
+	if \"--server\" in OS.get_cmdline_user_args():
+		var peer = ENetMultiplayerPeer.new()
+		peer.create_server(9080, 5)
+		multiplayer.multiplayer_peer = peer
+	
+	elif \"--client\" in OS.get_cmdline_user_args():
+		var peer = ENetMultiplayerPeer.new()
+		peer.create_client(\"127.0.0.1\", 9080)
+		multiplayer.multiplayer_peer = peer
+	
+	for x in range(-2, 3):
+		for y in range(5, 20, 2):
+			for z in range(-2, 3):
+				var cube = preload(\"res://test_cube.tscn\").instantiate()
+				cube.name = \"Cube\" + str(x) + \",\" + str(y) + \",\" + str(z)
+				cube.position = Vector3(x, y, z)
+				cube.transform.basis = Basis.IDENTITY.rotated(Vector3.BACK, PI / 4)
+				add_child(cube)
+"
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_xtv8l"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_hylad"]
+sky_material = SubResource("ProceduralSkyMaterial_xtv8l")
+
+[sub_resource type="Environment" id="Environment_x2kaf"]
+background_mode = 2
+sky = SubResource("Sky_hylad")
+glow_enabled = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sft4m"]
+size = Vector3(20, 1, 20)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bus8r"]
+size = Vector3(20, 1, 20)
+
+[node name="RigidBody3DSyncTest" type="Node3D" unique_id=118075108]
+script = SubResource("GDScript_bus8r")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=755571343]
+environment = SubResource("Environment_x2kaf")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=420721626]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Floor" type="StaticBody3D" parent="." unique_id=799795762]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=1926871563]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.53863525, 0, 0)
+shape = SubResource("BoxShape3D_sft4m")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor/CollisionShape3D" unique_id=566438363]
+mesh = SubResource("BoxMesh_bus8r")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1511161302]
+transform = Transform3D(1, 0, 0, 0, 0.6979054, 0.7161899, 0, -0.7161899, 0.6979054, 0.961493, 14.674898, 13.614652)
