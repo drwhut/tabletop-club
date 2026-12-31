@@ -1,0 +1,1254 @@
+# Tabletop Club Default Asset Pack Translation Template.
+# Copyright (c) 2020-2026 Benjamin 'drwhut' Beddows.
+# Copyright (c) 2021-2026 Tabletop Club contributors (see game/CREDITS.tres).
+# This file is distributed under the same license as the Tabletop Club package.
+# Benjamin 'drwhut' Beddows <drwhut@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2023-05-09 09:03\n"
+"PO-Revision-Date: 2026-12-31 15:12+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/tabletop-club/"
+"default-asset-pack/sv/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: extract_pot.py\n"
+"Language: sv\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+#: ../TabletopClub/boards/Chess_Board:1
+msgid "Chess Board"
+msgstr "Schackbräde"
+
+#: ../TabletopClub/boards/Chess_Board:2
+msgid "An 8x8 Chess board."
+msgstr "Ett schackbräde med 8 × 8 rutor."
+
+#: ../TabletopClub/boards/Go_Board_(Large):1
+msgid "Go Board (Large)"
+msgstr "Gobräde (stort)"
+
+#: ../TabletopClub/boards/Go_Board_(Large):2
+msgid "A 19x19 Goban."
+msgstr "Ett gobräde med 19 × 19 linjer."
+
+#: ../TabletopClub/boards/Go_Board_(Small):1
+msgid "Go Board (Small)"
+msgstr "Gobräde (litet)"
+
+#: ../TabletopClub/boards/Go_Board_(Small):2
+msgid "A 13x13 and 9x9 Goban."
+msgstr "Ett gobräde med 13 × 13 och 9 × 9 linjer."
+
+#: ../TabletopClub/cards/52-Card_Deck:1
+msgid "52-Card Deck"
+msgstr "Kortlek med 52 kort"
+
+#: ../TabletopClub/cards/52-Card_Deck:2
+msgid "A deck of poker-sized French-suited playing cards excluding jokers."
+msgstr "En kortlek i pokerformat med franska färger, utan jokrar."
+
+#: ../TabletopClub/cards/Ace_of_Clubs:1
+msgid "Ace of Clubs"
+msgstr "Klöveress"
+
+#: ../TabletopClub/cards/Ace_of_Clubs:2 ../TabletopClub/cards/Ace_of_Diamonds:2 ../TabletopClub/cards/Ace_of_Hearts:2 ../TabletopClub/cards/Ace_of_Spades:2 ../TabletopClub/cards/Eight_of_Clubs:2 ../TabletopClub/cards/Eight_of_Diamonds:2 ../TabletopClub/cards/Eight_of_Hearts:2 ../TabletopClub/cards/Eight_of_Spades:2 ../TabletopClub/cards/Five_of_Clubs:2 ../TabletopClub/cards/Five_of_Diamonds:2 ../TabletopClub/cards/Five_of_Hearts:2 ../TabletopClub/cards/Five_of_Spades:2 ../TabletopClub/cards/Four_of_Clubs:2 ../TabletopClub/cards/Four_of_Diamonds:2 ../TabletopClub/cards/Four_of_Hearts:2 ../TabletopClub/cards/Four_of_Spades:2 ../TabletopClub/cards/Jack_of_Clubs:2 ../TabletopClub/cards/Jack_of_Diamonds:2 ../TabletopClub/cards/Jack_of_Hearts:2 ../TabletopClub/cards/Jack_of_Spades:2 ../TabletopClub/cards/Joker_Black:2 ../TabletopClub/cards/Joker_Red:2 ../TabletopClub/cards/King_of_Clubs:2 ../TabletopClub/cards/King_of_Diamonds:2 ../TabletopClub/cards/King_of_Hearts:2 ../TabletopClub/cards/King_of_Spades:2 ../TabletopClub/cards/Nine_of_Clubs:2 ../TabletopClub/cards/Nine_of_Diamonds:2 ../TabletopClub/cards/Nine_of_Hearts:2 ../TabletopClub/cards/Nine_of_Spades:2 ../TabletopClub/cards/Queen_of_Clubs:2 ../TabletopClub/cards/Queen_of_Diamonds:2 ../TabletopClub/cards/Queen_of_Hearts:2 ../TabletopClub/cards/Queen_of_Spades:2 ../TabletopClub/cards/Seven_of_Clubs:2 ../TabletopClub/cards/Seven_of_Diamonds:2 ../TabletopClub/cards/Seven_of_Hearts:2 ../TabletopClub/cards/Seven_of_Spades:2 ../TabletopClub/cards/Six_of_Clubs:2 ../TabletopClub/cards/Six_of_Diamonds:2 ../TabletopClub/cards/Six_of_Hearts:2 ../TabletopClub/cards/Six_of_Spades:2 ../TabletopClub/cards/Ten_of_Clubs:2 ../TabletopClub/cards/Ten_of_Diamonds:2 ../TabletopClub/cards/Ten_of_Hearts:2 ../TabletopClub/cards/Ten_of_Spades:2 ../TabletopClub/cards/Three_of_Clubs:2 ../TabletopClub/cards/Three_of_Diamonds:2 ../TabletopClub/cards/Three_of_Hearts:2 ../TabletopClub/cards/Three_of_Spades:2 ../TabletopClub/cards/Two_of_Clubs:2 ../TabletopClub/cards/Two_of_Diamonds:2 ../TabletopClub/cards/Two_of_Hearts:2 ../TabletopClub/cards/Two_of_Spades:2
+msgid "A poker-sized French-suited playing card."
+msgstr "Ett spelkort i pokerformat ur en kortlek med franska färger."
+
+#: ../TabletopClub/cards/Ace_of_Diamonds:1
+msgid "Ace of Diamonds"
+msgstr "Ruteress"
+
+#: ../TabletopClub/cards/Ace_of_Hearts:1
+msgid "Ace of Hearts"
+msgstr "Hjärteress"
+
+#: ../TabletopClub/cards/Ace_of_Spades:1
+msgid "Ace of Spades"
+msgstr "Spaderess"
+
+#: ../TabletopClub/cards/Eight_of_Clubs:1
+msgid "Eight of Clubs"
+msgstr "Klöveråtta"
+
+#: ../TabletopClub/cards/Eight_of_Diamonds:1
+msgid "Eight of Diamonds"
+msgstr "Ruteråtta"
+
+#: ../TabletopClub/cards/Eight_of_Hearts:1
+msgid "Eight of Hearts"
+msgstr "Hjärteråtta"
+
+#: ../TabletopClub/cards/Eight_of_Spades:1
+msgid "Eight of Spades"
+msgstr "Spaderåtta"
+
+#: ../TabletopClub/cards/Five_of_Clubs:1
+msgid "Five of Clubs"
+msgstr "Klöverfemma"
+
+#: ../TabletopClub/cards/Five_of_Diamonds:1
+msgid "Five of Diamonds"
+msgstr "Ruterfemma"
+
+#: ../TabletopClub/cards/Five_of_Hearts:1
+msgid "Five of Hearts"
+msgstr "Hjärterfemma"
+
+#: ../TabletopClub/cards/Five_of_Spades:1
+msgid "Five of Spades"
+msgstr "Spaderfemma"
+
+#: ../TabletopClub/cards/Four_of_Clubs:1
+msgid "Four of Clubs"
+msgstr "Klöverfyra"
+
+#: ../TabletopClub/cards/Four_of_Diamonds:1
+msgid "Four of Diamonds"
+msgstr "Ruterfyra"
+
+#: ../TabletopClub/cards/Four_of_Hearts:1
+msgid "Four of Hearts"
+msgstr "Hjärterfyra"
+
+#: ../TabletopClub/cards/Four_of_Spades:1
+msgid "Four of Spades"
+msgstr "Spaderfyra"
+
+#: ../TabletopClub/cards/Jack_of_Clubs:1
+msgid "Jack of Clubs"
+msgstr "Klöverknekt"
+
+#: ../TabletopClub/cards/Jack_of_Diamonds:1
+msgid "Jack of Diamonds"
+msgstr "Ruterknekt"
+
+#: ../TabletopClub/cards/Jack_of_Hearts:1
+msgid "Jack of Hearts"
+msgstr "Hjärterknekt"
+
+#: ../TabletopClub/cards/Jack_of_Spades:1
+msgid "Jack of Spades"
+msgstr "Spaderknekt"
+
+#: ../TabletopClub/cards/Joker_Black:1
+msgid "Joker Black"
+msgstr "Svart joker"
+
+#: ../TabletopClub/cards/Joker_Red:1
+msgid "Joker Red"
+msgstr "Röd joker"
+
+#: ../TabletopClub/cards/King_of_Clubs:1
+msgid "King of Clubs"
+msgstr "Klöverkung"
+
+#: ../TabletopClub/cards/King_of_Diamonds:1
+msgid "King of Diamonds"
+msgstr "Ruterkung"
+
+#: ../TabletopClub/cards/King_of_Hearts:1
+msgid "King of Hearts"
+msgstr "Hjärterkung"
+
+#: ../TabletopClub/cards/King_of_Spades:1
+msgid "King of Spades"
+msgstr "Spaderkung"
+
+#: ../TabletopClub/cards/Nine_of_Clubs:1
+msgid "Nine of Clubs"
+msgstr "Klövernia"
+
+#: ../TabletopClub/cards/Nine_of_Diamonds:1
+msgid "Nine of Diamonds"
+msgstr "Ruternia"
+
+#: ../TabletopClub/cards/Nine_of_Hearts:1
+msgid "Nine of Hearts"
+msgstr "Hjärternia"
+
+#: ../TabletopClub/cards/Nine_of_Spades:1
+msgid "Nine of Spades"
+msgstr "Spadernia"
+
+#: ../TabletopClub/cards/Queen_of_Clubs:1
+msgid "Queen of Clubs"
+msgstr "Klöverdam"
+
+#: ../TabletopClub/cards/Queen_of_Diamonds:1
+msgid "Queen of Diamonds"
+msgstr "Ruterdam"
+
+#: ../TabletopClub/cards/Queen_of_Hearts:1
+msgid "Queen of Hearts"
+msgstr "Hjärterdam"
+
+#: ../TabletopClub/cards/Queen_of_Spades:1
+msgid "Queen of Spades"
+msgstr "Spaderdam"
+
+#: ../TabletopClub/cards/Seer:1
+msgid "Seer"
+msgstr "Siare"
+
+#: ../TabletopClub/cards/Seer:2
+msgid "Helps villagers by secretly inspecting someone's role every night."
+msgstr "Hjälper byborna genom att i hemlighet undersöka någons roll varje natt."
+
+#: ../TabletopClub/cards/Seven_of_Clubs:1
+msgid "Seven of Clubs"
+msgstr "Klöversjua"
+
+#: ../TabletopClub/cards/Seven_of_Diamonds:1
+msgid "Seven of Diamonds"
+msgstr "Rutersjua"
+
+#: ../TabletopClub/cards/Seven_of_Hearts:1
+msgid "Seven of Hearts"
+msgstr "Hjärtersjua"
+
+#: ../TabletopClub/cards/Seven_of_Spades:1
+msgid "Seven of Spades"
+msgstr "Spadersjua"
+
+#: ../TabletopClub/cards/Six_of_Clubs:1
+msgid "Six of Clubs"
+msgstr "Klöversexa"
+
+#: ../TabletopClub/cards/Six_of_Diamonds:1
+msgid "Six of Diamonds"
+msgstr "Rutersexa"
+
+#: ../TabletopClub/cards/Six_of_Hearts:1
+msgid "Six of Hearts"
+msgstr "Hjärtersexa"
+
+#: ../TabletopClub/cards/Six_of_Spades:1
+msgid "Six of Spades"
+msgstr "Spadersexa"
+
+#: ../TabletopClub/cards/Ten_of_Clubs:1
+msgid "Ten of Clubs"
+msgstr "Klövertia"
+
+#: ../TabletopClub/cards/Ten_of_Diamonds:1
+msgid "Ten of Diamonds"
+msgstr "Rutertia"
+
+#: ../TabletopClub/cards/Ten_of_Hearts:1
+msgid "Ten of Hearts"
+msgstr "Hjärtertia"
+
+#: ../TabletopClub/cards/Ten_of_Spades:1
+msgid "Ten of Spades"
+msgstr "Spadertia"
+
+#: ../TabletopClub/cards/Three_of_Clubs:1
+msgid "Three of Clubs"
+msgstr "Klövertrea"
+
+#: ../TabletopClub/cards/Three_of_Diamonds:1
+msgid "Three of Diamonds"
+msgstr "Rutertrea"
+
+#: ../TabletopClub/cards/Three_of_Hearts:1
+msgid "Three of Hearts"
+msgstr "Hjärtertrea"
+
+#: ../TabletopClub/cards/Three_of_Spades:1
+msgid "Three of Spades"
+msgstr "Spadertrea"
+
+#: ../TabletopClub/cards/Two_of_Clubs:1
+msgid "Two of Clubs"
+msgstr "Klövertvåa"
+
+#: ../TabletopClub/cards/Two_of_Diamonds:1
+msgid "Two of Diamonds"
+msgstr "Rutertvåa"
+
+#: ../TabletopClub/cards/Two_of_Hearts:1
+msgid "Two of Hearts"
+msgstr "Hjärtertvåa"
+
+#: ../TabletopClub/cards/Two_of_Spades:1
+msgid "Two of Spades"
+msgstr "Spadertvåa"
+
+#: ../TabletopClub/cards/Villager:1
+msgid "Villager"
+msgstr "Bybo"
+
+#: ../TabletopClub/cards/Villager:2
+msgid "Avoid being eaten by werewolves at night by voting against them during the day."
+msgstr ""
+"Undvik att bli uppäten av varulvar på natten genom att rösta mot dem på "
+"dagen."
+
+#: ../TabletopClub/cards/Werewolf:1
+msgid "Werewolf"
+msgstr "Varulv"
+
+#: ../TabletopClub/cards/Werewolf:2
+msgid "Decide who to feast upon every night with your pack, avoid suspision from villagers."
+msgstr ""
+"Bestäm tillsammans med din flock vem ni ska äta varje natt och undvik att "
+"väcka bybornas misstankar."
+
+#: ../TabletopClub/containers/Pot:1
+msgid "Pot"
+msgstr "Kruka"
+
+#: ../TabletopClub/containers/Purse:1
+msgid "Purse"
+msgstr "Pung"
+
+#: ../TabletopClub/containers/Red_Cup:1
+msgid "Red Cup"
+msgstr "Röd mugg"
+
+#: ../TabletopClub/dice/d4/d4_(Black):1
+msgid "d4 (Black)"
+msgstr "d4 (svart)"
+
+#: ../TabletopClub/dice/d4/d4_(Black):2 ../TabletopClub/dice/d4/d4_(Blue):2 ../TabletopClub/dice/d4/d4_(Brown):2 ../TabletopClub/dice/d4/d4_(Cyan):2 ../TabletopClub/dice/d4/d4_(Green):2 ../TabletopClub/dice/d4/d4_(Orange):2 ../TabletopClub/dice/d4/d4_(Pink):2 ../TabletopClub/dice/d4/d4_(Purple):2 ../TabletopClub/dice/d4/d4_(Red):2 ../TabletopClub/dice/d4/d4_(White):2 ../TabletopClub/dice/d4/d4_(Yellow):2
+msgid "A 4-sided die."
+msgstr "En 4-sidig tärning."
+
+#: ../TabletopClub/dice/d4/d4_(Blue):1
+msgid "d4 (Blue)"
+msgstr "d4 (blå)"
+
+#: ../TabletopClub/dice/d4/d4_(Brown):1
+msgid "d4 (Brown)"
+msgstr "d4 (brun)"
+
+#: ../TabletopClub/dice/d4/d4_(Cyan):1
+msgid "d4 (Cyan)"
+msgstr "d4 (cyan)"
+
+#: ../TabletopClub/dice/d4/d4_(Green):1
+msgid "d4 (Green)"
+msgstr "d4 (grön)"
+
+#: ../TabletopClub/dice/d4/d4_(Orange):1
+msgid "d4 (Orange)"
+msgstr "d4 (orange)"
+
+#: ../TabletopClub/dice/d4/d4_(Pink):1
+msgid "d4 (Pink)"
+msgstr "d4 (rosa)"
+
+#: ../TabletopClub/dice/d4/d4_(Purple):1
+msgid "d4 (Purple)"
+msgstr "d4 (lila)"
+
+#: ../TabletopClub/dice/d4/d4_(Red):1
+msgid "d4 (Red)"
+msgstr "d4 (röd)"
+
+#: ../TabletopClub/dice/d4/d4_(White):1
+msgid "d4 (White)"
+msgstr "d4 (vit)"
+
+#: ../TabletopClub/dice/d4/d4_(Yellow):1
+msgid "d4 (Yellow)"
+msgstr "d4 (gul)"
+
+#: ../TabletopClub/dice/d6/d6_(Black):1
+msgid "d6 (Black)"
+msgstr "d6 (svart)"
+
+#: ../TabletopClub/dice/d6/d6_(Black):2 ../TabletopClub/dice/d6/d6_(Blue):2 ../TabletopClub/dice/d6/d6_(Brown):2 ../TabletopClub/dice/d6/d6_(Cyan):2 ../TabletopClub/dice/d6/d6_(Green):2 ../TabletopClub/dice/d6/d6_(Orange):2 ../TabletopClub/dice/d6/d6_(Pink):2 ../TabletopClub/dice/d6/d6_(Purple):2 ../TabletopClub/dice/d6/d6_(Red):2 ../TabletopClub/dice/d6/d6_(Traditional):2 ../TabletopClub/dice/d6/d6_(White):2 ../TabletopClub/dice/d6/d6_(Yellow):2
+msgid "A 6-sided die."
+msgstr "En 6-sidig tärning."
+
+#: ../TabletopClub/dice/d6/d6_(Blue):1
+msgid "d6 (Blue)"
+msgstr "d6 (blå)"
+
+#: ../TabletopClub/dice/d6/d6_(Brown):1
+msgid "d6 (Brown)"
+msgstr "d6 (brun)"
+
+#: ../TabletopClub/dice/d6/d6_(Cyan):1
+msgid "d6 (Cyan)"
+msgstr "d6 (cyan)"
+
+#: ../TabletopClub/dice/d6/d6_(Green):1
+msgid "d6 (Green)"
+msgstr "d6 (grön)"
+
+#: ../TabletopClub/dice/d6/d6_(Orange):1
+msgid "d6 (Orange)"
+msgstr "d6 (orange)"
+
+#: ../TabletopClub/dice/d6/d6_(Pink):1
+msgid "d6 (Pink)"
+msgstr "d6 (rosa)"
+
+#: ../TabletopClub/dice/d6/d6_(Purple):1
+msgid "d6 (Purple)"
+msgstr "d6 (lila)"
+
+#: ../TabletopClub/dice/d6/d6_(Red):1
+msgid "d6 (Red)"
+msgstr "d6 (röd)"
+
+#: ../TabletopClub/dice/d6/d6_(Traditional):1
+msgid "d6 (Traditional)"
+msgstr "d6 (traditionell)"
+
+#: ../TabletopClub/dice/d6/d6_(White):1
+msgid "d6 (White)"
+msgstr "d6 (vit)"
+
+#: ../TabletopClub/dice/d6/d6_(Yellow):1
+msgid "d6 (Yellow)"
+msgstr "d6 (gul)"
+
+#: ../TabletopClub/dice/d8/d8_(Black):1
+msgid "d8 (Black)"
+msgstr "d8 (svart)"
+
+#: ../TabletopClub/dice/d8/d8_(Black):2 ../TabletopClub/dice/d8/d8_(Blue):2 ../TabletopClub/dice/d8/d8_(Brown):2 ../TabletopClub/dice/d8/d8_(Cyan):2 ../TabletopClub/dice/d8/d8_(Green):2 ../TabletopClub/dice/d8/d8_(Orange):2 ../TabletopClub/dice/d8/d8_(Pink):2 ../TabletopClub/dice/d8/d8_(Purple):2 ../TabletopClub/dice/d8/d8_(Red):2 ../TabletopClub/dice/d8/d8_(White):2 ../TabletopClub/dice/d8/d8_(Yellow):2
+msgid "An 8-sided die."
+msgstr "En 8-sidig tärning."
+
+#: ../TabletopClub/dice/d8/d8_(Blue):1
+msgid "d8 (Blue)"
+msgstr "d8 (blå)"
+
+#: ../TabletopClub/dice/d8/d8_(Brown):1
+msgid "d8 (Brown)"
+msgstr "d8 (brun)"
+
+#: ../TabletopClub/dice/d8/d8_(Cyan):1
+msgid "d8 (Cyan)"
+msgstr "d8 (cyan)"
+
+#: ../TabletopClub/dice/d8/d8_(Green):1
+msgid "d8 (Green)"
+msgstr "d8 (grön)"
+
+#: ../TabletopClub/dice/d8/d8_(Orange):1
+msgid "d8 (Orange)"
+msgstr "d8 (orange)"
+
+#: ../TabletopClub/dice/d8/d8_(Pink):1
+msgid "d8 (Pink)"
+msgstr "d8 (rosa)"
+
+#: ../TabletopClub/dice/d8/d8_(Purple):1
+msgid "d8 (Purple)"
+msgstr "d8 (lila)"
+
+#: ../TabletopClub/dice/d8/d8_(Red):1
+msgid "d8 (Red)"
+msgstr "d8 (röd)"
+
+#: ../TabletopClub/dice/d8/d8_(White):1
+msgid "d8 (White)"
+msgstr "d8 (vit)"
+
+#: ../TabletopClub/dice/d8/d8_(Yellow):1
+msgid "d8 (Yellow)"
+msgstr "d8 (gul)"
+
+#: ../TabletopClub/dice/d10/d10_(Black):1
+msgid "d10 (Black)"
+msgstr "d10 (svart)"
+
+#: ../TabletopClub/dice/d10/d10_(Black):2 ../TabletopClub/dice/d10/d10_(Blue):2 ../TabletopClub/dice/d10/d10_(Brown):2 ../TabletopClub/dice/d10/d10_(Cyan):2 ../TabletopClub/dice/d10/d10_(Green):2 ../TabletopClub/dice/d10/d10_(Orange):2 ../TabletopClub/dice/d10/d10_(Percent)_(Black):2 ../TabletopClub/dice/d10/d10_(Percent)_(Blue):2 ../TabletopClub/dice/d10/d10_(Percent)_(Brown):2 ../TabletopClub/dice/d10/d10_(Percent)_(Cyan):2 ../TabletopClub/dice/d10/d10_(Percent)_(Green):2 ../TabletopClub/dice/d10/d10_(Percent)_(Orange):2 ../TabletopClub/dice/d10/d10_(Percent)_(Pink):2 ../TabletopClub/dice/d10/d10_(Percent)_(Purple):2 ../TabletopClub/dice/d10/d10_(Percent)_(Red):2 ../TabletopClub/dice/d10/d10_(Percent)_(White):2 ../TabletopClub/dice/d10/d10_(Percent)_(Yellow):2 ../TabletopClub/dice/d10/d10_(Pink):2 ../TabletopClub/dice/d10/d10_(Purple):2 ../TabletopClub/dice/d10/d10_(Red):2 ../TabletopClub/dice/d10/d10_(White):2 ../TabletopClub/dice/d10/d10_(Yellow):2
+msgid "A 10-sided die."
+msgstr "En 10-sidig tärning."
+
+#: ../TabletopClub/dice/d10/d10_(Blue):1
+msgid "d10 (Blue)"
+msgstr "d10 (blå)"
+
+#: ../TabletopClub/dice/d10/d10_(Brown):1
+msgid "d10 (Brown)"
+msgstr "d10 (brun)"
+
+#: ../TabletopClub/dice/d10/d10_(Cyan):1
+msgid "d10 (Cyan)"
+msgstr "d10 (cyan)"
+
+#: ../TabletopClub/dice/d10/d10_(Green):1
+msgid "d10 (Green)"
+msgstr "d10 (grön)"
+
+#: ../TabletopClub/dice/d10/d10_(Orange):1
+msgid "d10 (Orange)"
+msgstr "d10 (orange)"
+
+#: ../TabletopClub/dice/d10/d10_(Percent)_(Black):1
+msgid "d10 (Percent) (Black)"
+msgstr "d10 (procent) (svart)"
+
+#: ../TabletopClub/dice/d10/d10_(Percent)_(Blue):1
+msgid "d10 (Percent) (Blue)"
+msgstr "d10 (procent) (blå)"
+
+#: ../TabletopClub/dice/d10/d10_(Percent)_(Brown):1
+msgid "d10 (Percent) (Brown)"
+msgstr "d10 (procent) (brun)"
+
+#: ../TabletopClub/dice/d10/d10_(Percent)_(Cyan):1
+msgid "d10 (Percent) (Cyan)"
+msgstr "d10 (procent) (cyan)"
+
+#: ../TabletopClub/dice/d10/d10_(Percent)_(Green):1
+msgid "d10 (Percent) (Green)"
+msgstr "d10 (procent) (grön)"
+
+#: ../TabletopClub/dice/d10/d10_(Percent)_(Orange):1
+msgid "d10 (Percent) (Orange)"
+msgstr "d10 (procent) (orange)"
+
+#: ../TabletopClub/dice/d10/d10_(Percent)_(Pink):1
+msgid "d10 (Percent) (Pink)"
+msgstr "d10 (procent) (rosa)"
+
+#: ../TabletopClub/dice/d10/d10_(Percent)_(Purple):1
+msgid "d10 (Percent) (Purple)"
+msgstr "d10 (procent) (lila)"
+
+#: ../TabletopClub/dice/d10/d10_(Percent)_(Red):1
+msgid "d10 (Percent) (Red)"
+msgstr "d10 (procent) (röd)"
+
+#: ../TabletopClub/dice/d10/d10_(Percent)_(White):1
+msgid "d10 (Percent) (White)"
+msgstr "d10 (procent) (vit)"
+
+#: ../TabletopClub/dice/d10/d10_(Percent)_(Yellow):1
+msgid "d10 (Percent) (Yellow)"
+msgstr "d10 (procent) (gul)"
+
+#: ../TabletopClub/dice/d10/d10_(Pink):1
+msgid "d10 (Pink)"
+msgstr "d10 (rosa)"
+
+#: ../TabletopClub/dice/d10/d10_(Purple):1
+msgid "d10 (Purple)"
+msgstr "d10 (lila)"
+
+#: ../TabletopClub/dice/d10/d10_(Red):1
+msgid "d10 (Red)"
+msgstr "d10 (röd)"
+
+#: ../TabletopClub/dice/d10/d10_(White):1
+msgid "d10 (White)"
+msgstr "d10 (vit)"
+
+#: ../TabletopClub/dice/d10/d10_(Yellow):1
+msgid "d10 (Yellow)"
+msgstr "d10 (gul)"
+
+#: ../TabletopClub/dice/d12/d12_(Black):1
+msgid "d12 (Black)"
+msgstr "d12 (svart)"
+
+#: ../TabletopClub/dice/d12/d12_(Black):2 ../TabletopClub/dice/d12/d12_(Blue):2 ../TabletopClub/dice/d12/d12_(Brown):2 ../TabletopClub/dice/d12/d12_(Cyan):2 ../TabletopClub/dice/d12/d12_(Green):2 ../TabletopClub/dice/d12/d12_(Orange):2 ../TabletopClub/dice/d12/d12_(Pink):2 ../TabletopClub/dice/d12/d12_(Purple):2 ../TabletopClub/dice/d12/d12_(Red):2 ../TabletopClub/dice/d12/d12_(White):2 ../TabletopClub/dice/d12/d12_(Yellow):2
+msgid "A 12-sided die."
+msgstr "En 12-sidig tärning."
+
+#: ../TabletopClub/dice/d12/d12_(Blue):1
+msgid "d12 (Blue)"
+msgstr "d12 (blå)"
+
+#: ../TabletopClub/dice/d12/d12_(Brown):1
+msgid "d12 (Brown)"
+msgstr "d12 (brun)"
+
+#: ../TabletopClub/dice/d12/d12_(Cyan):1
+msgid "d12 (Cyan)"
+msgstr "d12 (cyan)"
+
+#: ../TabletopClub/dice/d12/d12_(Green):1
+msgid "d12 (Green)"
+msgstr "d12 (grön)"
+
+#: ../TabletopClub/dice/d12/d12_(Orange):1
+msgid "d12 (Orange)"
+msgstr "d12 (orange)"
+
+#: ../TabletopClub/dice/d12/d12_(Pink):1
+msgid "d12 (Pink)"
+msgstr "d12 (rosa)"
+
+#: ../TabletopClub/dice/d12/d12_(Purple):1
+msgid "d12 (Purple)"
+msgstr "d12 (lila)"
+
+#: ../TabletopClub/dice/d12/d12_(Red):1
+msgid "d12 (Red)"
+msgstr "d12 (röd)"
+
+#: ../TabletopClub/dice/d12/d12_(White):1
+msgid "d12 (White)"
+msgstr "d12 (vit)"
+
+#: ../TabletopClub/dice/d12/d12_(Yellow):1
+msgid "d12 (Yellow)"
+msgstr "d12 (gul)"
+
+#: ../TabletopClub/dice/d20/d20_(Black):1
+msgid "d20 (Black)"
+msgstr "d20 (svart)"
+
+#: ../TabletopClub/dice/d20/d20_(Black):2 ../TabletopClub/dice/d20/d20_(Blue):2 ../TabletopClub/dice/d20/d20_(Brown):2 ../TabletopClub/dice/d20/d20_(Cyan):2 ../TabletopClub/dice/d20/d20_(Green):2 ../TabletopClub/dice/d20/d20_(Orange):2 ../TabletopClub/dice/d20/d20_(Pink):2 ../TabletopClub/dice/d20/d20_(Purple):2 ../TabletopClub/dice/d20/d20_(Red):2 ../TabletopClub/dice/d20/d20_(White):2 ../TabletopClub/dice/d20/d20_(Yellow):2
+msgid "A 20-sided die."
+msgstr "En 20-sidig tärning."
+
+#: ../TabletopClub/dice/d20/d20_(Blue):1
+msgid "d20 (Blue)"
+msgstr "d20 (blå)"
+
+#: ../TabletopClub/dice/d20/d20_(Brown):1
+msgid "d20 (Brown)"
+msgstr "d20 (brun)"
+
+#: ../TabletopClub/dice/d20/d20_(Cyan):1
+msgid "d20 (Cyan)"
+msgstr "d20 (cyan)"
+
+#: ../TabletopClub/dice/d20/d20_(Green):1
+msgid "d20 (Green)"
+msgstr "d20 (grön)"
+
+#: ../TabletopClub/dice/d20/d20_(Orange):1
+msgid "d20 (Orange)"
+msgstr "d20 (orange)"
+
+#: ../TabletopClub/dice/d20/d20_(Pink):1
+msgid "d20 (Pink)"
+msgstr "d20 (rosa)"
+
+#: ../TabletopClub/dice/d20/d20_(Purple):1
+msgid "d20 (Purple)"
+msgstr "d20 (lila)"
+
+#: ../TabletopClub/dice/d20/d20_(Red):1
+msgid "d20 (Red)"
+msgstr "d20 (röd)"
+
+#: ../TabletopClub/dice/d20/d20_(White):1
+msgid "d20 (White)"
+msgstr "d20 (vit)"
+
+#: ../TabletopClub/dice/d20/d20_(Yellow):1
+msgid "d20 (Yellow)"
+msgstr "d20 (gul)"
+
+#: ../TabletopClub/games/Chess:1
+msgid "Chess"
+msgstr "Schack"
+
+#: ../TabletopClub/games/Chess:2
+msgid "Standard Chess for two players."
+msgstr "Vanligt schack för två spelare."
+
+#: ../TabletopClub/games/Dominoes:1
+msgid "Dominoes"
+msgstr "Domino"
+
+#: ../TabletopClub/games/Dominoes:2
+msgid "A bag with 28 tiles has been provided."
+msgstr "En påse med 28 dominobrickor ingår."
+
+#: ../TabletopClub/games/Go:1
+msgid "Go"
+msgstr "Go"
+
+#: ../TabletopClub/games/Go:2
+msgid ""
+"Standard Go for two players.\n"
+"Can play on a 19x19, 13x13, or 9x9 board."
+msgstr ""
+"Vanligt go för två spelare.\n"
+"Kan spelas på ett bräde med 19 × 19, 13 × 13 eller 9 × 9 linjer."
+
+#: ../TabletopClub/games/Poker:1
+msgid "Poker"
+msgstr "Poker"
+
+#: ../TabletopClub/games/Poker:2
+msgid "Each player has been given 25 chips, which sum up to a value of 500."
+msgstr "Varje spelare har fått 25 marker med ett sammanlagt värde av 500."
+
+#: ../TabletopClub/music/Airport_Lounge_-_Kevin_MacLeod:1
+msgid "Airport Lounge - Kevin MacLeod"
+msgstr "Airport Lounge - Kevin MacLeod"
+
+#: ../TabletopClub/music/Airport_Lounge_-_Kevin_MacLeod:2
+msgid "Light and airy, this piece is guaranteed not to steal focus."
+msgstr ""
+"Lätt och luftigt – det här stycket stjäl garanterat inte uppmärksamheten."
+
+#: ../TabletopClub/music/Backbay_Lounge_-_Kevin_MacLeod:1
+msgid "Backbay Lounge - Kevin MacLeod"
+msgstr "Backbay Lounge - Kevin MacLeod"
+
+#: ../TabletopClub/music/Backbay_Lounge_-_Kevin_MacLeod:2
+msgid "This is cool. You can walk into a dinner party, grab a glass of prosecco, kiss the host, then casually defuse a large bomb one second before the timer runs out. That level of cool. Maybe you're not that cool, but if you adopt this as your personal theme tune, people will THINK you're that cool."
+msgstr ""
+"Det här är coolt. Du kan kliva in på en middagsbjudning, ta ett glas "
+"prosecco, kyssa värden och sedan i lugn och ro desarmera en stor bomb en "
+"sekund innan tiden går ut. Så coolt är det. Du kanske inte är riktigt så "
+"cool, men om du gör det här till din personliga signaturmelodi kommer folk "
+"att TRO att du är det."
+
+#: ../TabletopClub/music/Bossa_Antigua_-_Kevin_MacLeod:1
+msgid "Bossa Antigua - Kevin MacLeod"
+msgstr "Bossa Antigua - Kevin MacLeod"
+
+#: ../TabletopClub/music/Bossa_Antigua_-_Kevin_MacLeod:2
+msgid "Oh hello. I didn't see you there. Welcome to my pad. My favorite parts are the view of the beach, and this very groovy orange shag-carpeting on the walls. I still haven't been able to teach my Roombas to get up by the ceiling, though."
+msgstr ""
+"Jaha, hej! Jag såg dig inte där. Välkommen hem till mig. Jag gillar särskilt "
+"utsikten över stranden och den här riktigt svängiga orange ryamattan på "
+"väggarna. Fast jag har fortfarande inte lyckats lära mina Roomba-dammsugare "
+"att ta sig upp till taket."
+
+#: ../TabletopClub/music/Deadly_Roulette_-_Kevin_MacLeod:1
+msgid "Deadly Roulette - Kevin MacLeod"
+msgstr "Deadly Roulette - Kevin MacLeod"
+
+#: ../TabletopClub/music/Deadly_Roulette_-_Kevin_MacLeod:2
+msgid "Jazzy! Gumshoe-y! Mystery-y! I suck at making adjectives. Who needs adjectives anyway! I'm fine without adjectives. How fine without adjectives, you may ask? I can't say - as that would require some sort of descriptor! And I don't need descriptors in my writings... Maybe one... tiny little... NO! What am I thinking!? I refuse! I've completely had it with adjectives! Hah! Adverbs work perfectly fine! Woohoo! Adverbs! And before I get mail... adjectives killed my family, so I can go off on them all I want."
+msgstr ""
+"Jazzigt! Detektivaktigt! Mysterieaktigt! Jag är usel på att hitta på "
+"adjektiv. Vem behöver adjektiv egentligen! Jag klarar mig fint utan "
+"adjektiv. Hur fint då, undrar du kanske? Det kan jag inte säga – det skulle "
+"kräva någon sorts beskrivande ord! Och jag behöver inga beskrivande ord i "
+"mina texter… Kanske ett… pyttelitet… NEJ! Vad tänker jag på!? Jag vägrar! "
+"Jag har fått fullständigt nog av adjektiv! Ha! Adverb fungerar alldeles "
+"utmärkt! Tjoho! Adverb! Och innan någon skriver till mig… adjektiv dödade "
+"min familj, så jag får skälla på dem hur mycket jag vill."
+
+#: ../TabletopClub/music/George_Street_Shuffle_-_Kevin_MacLeod:1
+msgid "George Street Shuffle - Kevin MacLeod"
+msgstr "George Street Shuffle - Kevin MacLeod"
+
+#: ../TabletopClub/music/George_Street_Shuffle_-_Kevin_MacLeod:2
+msgid "Nice little non-offending light jazz piece for vibes."
+msgstr ""
+"Ett trevligt litet stycke lättsam jazz som skapar stämning utan att störa."
+
+#: ../TabletopClub/music/Hard_Boiled_-_Kevin_MacLeod:1
+msgid "Hard Boiled - Kevin MacLeod"
+msgstr "Hard Boiled - Kevin MacLeod"
+
+#: ../TabletopClub/music/Hard_Boiled_-_Kevin_MacLeod:2
+msgid "You're looking for the low-down, huh? That's going to take lettuce. You want the dope? the scoop? the skinny? Ten bucks a day plus expenses. No negotiations. I ain't no fourth-rate gumshoe - but a ducky shincracker like you already knew that... Out of curiosity, what's the word for people who overuse slang?"
+msgstr ""
+"Du är ute efter sanningen, va? Det kommer att kosta stålar. Vill du ha "
+"skvallret? Det senaste? Hela bilden? Tio dollar om dagen plus omkostnader. "
+"Inget prutande. Jag är ingen fjärde klassens privatdetektiv – men en "
+"danskung som du visste väl redan det… Bara av nyfikenhet: vad kallas folk "
+"som använder för mycket slang?"
+
+#: ../TabletopClub/music/In_Your_Arms_-_Kevin_MacLeod:1
+msgid "In Your Arms - Kevin MacLeod"
+msgstr "In Your Arms - Kevin MacLeod"
+
+#: ../TabletopClub/music/In_Your_Arms_-_Kevin_MacLeod:2
+msgid "A piece of music from a more elegant time, 1940. This is a beautiful slow piece that will make you want to pick up some champagne and go off slow dancing with people... or penguins. I like penguins. And now some searchable words: Big Band. 1940s. Forties. Formal Party. Penguin Slow Dance. No Whammies."
+msgstr ""
+"Ett musikstycke från en elegantare tid, 1940. Det här är ett vackert, "
+"långsamt stycke som får dig att vilja ta ett glas champagne och dansa "
+"tryckare med folk… eller pingviner. Jag gillar pingviner. Och nu några "
+"sökord: Storband. 1940-tal. Fyrtiotal. Högtidlig fest. Pingvintryckare. Inga "
+"nitlotter."
+
+#: ../TabletopClub/music/Lobby_Time_-_Kevin_MacLeod:1
+msgid "Lobby Time - Kevin MacLeod"
+msgstr "Lobby Time - Kevin MacLeod"
+
+#: ../TabletopClub/music/Lobby_Time_-_Kevin_MacLeod:2
+msgid "Welcome to the lobby of the FUTURE! Luxurious automatic ashtrays, and modern green vinyl furnishings set off the shag carpeted walls. Enjoy a Rusty Nail from our cheerful bar staff (with a complimentary cheese and fruit plate before 5pm). We feature prime rib dinners every day that ends in a \"y\"! Remember to tip the bellhops at least 5 cents per bag. Enjoy your stay! This was written 2 years before it was published, because I didn't have a good enough upright bass sample to make it go."
+msgstr ""
+"Välkommen till FRAMTIDENS hotellobby! Lyxiga automatiska askkoppar och "
+"moderna gröna vinylmöbler framhäver de ryaklädda väggarna. Njut av en Rusty "
+"Nail från vår glada barpersonal (med en kostnadsfri ost- och frukttallrik "
+"före klockan 17). Vi serverar entrecôte varje dag som slutar på ”dag”! Kom "
+"ihåg att ge piccoloerna minst 5 cent i dricks per väska. Ha en trevlig "
+"vistelse! Det här skrevs två år före publiceringen, eftersom jag inte hade "
+"ett tillräckligt bra kontrabassampel för att få det att fungera."
+
+#: ../TabletopClub/music/Night_on_the_Docks_-_Sax_-_Kevin_MacLeod:1
+msgid "Night on the Docks - Sax - Kevin MacLeod"
+msgstr "Night on the Docks - Sax - Kevin MacLeod"
+
+#: ../TabletopClub/music/Night_on_the_Docks_-_Sax_-_Kevin_MacLeod:2
+msgid "Sad and smooth; Think 1950's detective film."
+msgstr "Sorgset och mjukt. Tänk detektivfilm från 1950-talet."
+
+#: ../TabletopClub/music/Shades_of_Spring_-_Kevin_MacLeod:1
+msgid "Shades of Spring - Kevin MacLeod"
+msgstr "Shades of Spring - Kevin MacLeod"
+
+#: ../TabletopClub/music/Shades_of_Spring_-_Kevin_MacLeod:2
+msgid "Sort of a minor mid-tempo jazz combo with 2 pianos. Melody is doubled in octaves. Soloist goes outside more than the guy comping... but hey - what are soloists for?"
+msgstr ""
+"Ungefär en jazzensemble i moll och medeltempo med två pianon. Melodin "
+"dubbleras i oktaver. Solisten tar ut svängarna mer än den som kompar… men "
+"vad har man annars solister till?"
+
+#: ../TabletopClub/music/Smooth_Lovin_-_Kevin_MacLeod:1
+msgid "Smooth Lovin - Kevin MacLeod"
+msgstr "Smooth Lovin - Kevin MacLeod"
+
+#: ../TabletopClub/music/Smooth_Lovin_-_Kevin_MacLeod:2
+msgid "This one got turned up to 11. I started producing this as a parody... then I really started liking it, so I guess it is a pastiche now? Oh, man... I wish there was an allowance for pastiche in copyright like there is for parody."
+msgstr ""
+"Den här skruvades upp till elva. Jag började producera den som en parodi… "
+"sedan började jag verkligen gilla den, så nu är det väl en pastisch? Åh, vad "
+"jag önskar att upphovsrätten gjorde samma undantag för pastisch som för "
+"parodi."
+
+#: ../TabletopClub/music/Spy_Glass_-_Kevin_MacLeod:1
+msgid "Spy Glass - Kevin MacLeod"
+msgstr "Spy Glass - Kevin MacLeod"
+
+#: ../TabletopClub/music/Spy_Glass_-_Kevin_MacLeod:2
+msgid "The year is... I have no idea. Timeless. Could be now, could be in the 1950s. Super cool jazz for your hardcore detectives! Also useful for beat poets! Also useful for ennui or boredom! Well, interesting sorts of boredom."
+msgstr ""
+"Året är… jag har ingen aning. Tidlöst. Det kan vara nu eller på 1950-talet. "
+"Supercool jazz för dina riktigt hårdkokta detektiver! Fungerar också för "
+"beatpoeter! Fungerar också vid leda eller tristess! Nåja, intressanta "
+"sorters tristess."
+
+#: ../TabletopClub/pieces/Bishop_Black:1
+msgid "Bishop Black"
+msgstr "Svart löpare"
+
+#: ../TabletopClub/pieces/Bishop_White:1
+msgid "Bishop White"
+msgstr "Vit löpare"
+
+#: ../TabletopClub/pieces/King_Black:1
+msgid "King Black"
+msgstr "Svart kung"
+
+#: ../TabletopClub/pieces/King_White:1
+msgid "King White"
+msgstr "Vit kung"
+
+#: ../TabletopClub/pieces/Knight_Black:1
+msgid "Knight Black"
+msgstr "Svart springare"
+
+#: ../TabletopClub/pieces/Knight_White:1
+msgid "Knight White"
+msgstr "Vit springare"
+
+#: ../TabletopClub/pieces/Pawn_Black:1
+msgid "Pawn Black"
+msgstr "Svart bonde"
+
+#: ../TabletopClub/pieces/Pawn_White:1
+msgid "Pawn White"
+msgstr "Vit bonde"
+
+#: ../TabletopClub/pieces/Queen_Black:1
+msgid "Queen Black"
+msgstr "Svart drottning"
+
+#: ../TabletopClub/pieces/Queen_White:1
+msgid "Queen White"
+msgstr "Vit drottning"
+
+#: ../TabletopClub/pieces/Rook_Black:1
+msgid "Rook Black"
+msgstr "Svart torn"
+
+#: ../TabletopClub/pieces/Rook_White:1
+msgid "Rook White"
+msgstr "Vitt torn"
+
+#: ../TabletopClub/pieces/Stone_Black:1
+msgid "Stone Black"
+msgstr "Svart sten"
+
+#: ../TabletopClub/pieces/Stone_White:1
+msgid "Stone White"
+msgstr "Vit sten"
+
+#: ../TabletopClub/skyboxes/Clouds:1
+msgid "Clouds"
+msgstr "Moln"
+
+#: ../TabletopClub/skyboxes/Dallas_West:1
+msgid "Dallas West"
+msgstr "Dallas West"
+
+#: ../TabletopClub/skyboxes/Forest:1
+msgid "Forest"
+msgstr "Skog"
+
+#: ../TabletopClub/skyboxes/Hornstulls_Strand:1
+msgid "Hornstulls Strand"
+msgstr "Hornstulls Strand"
+
+#: ../TabletopClub/skyboxes/Ice_River:1
+msgid "Ice River"
+msgstr "Isflod"
+
+#: ../TabletopClub/skyboxes/Marriott_Madison_West:1
+msgid "Marriott Madison West"
+msgstr "Marriott Madison West"
+
+#: ../TabletopClub/skyboxes/Maskonaive:1
+msgid "Maskonaive"
+msgstr "Maskonaive"
+
+#: ../TabletopClub/skyboxes/Nebula:1
+msgid "Nebula"
+msgstr "Nebulosa"
+
+#: ../TabletopClub/skyboxes/Niagra_Falls:1
+msgid "Niagra Falls"
+msgstr "Niagarafallen"
+
+#: ../TabletopClub/skyboxes/Park:1
+msgid "Park"
+msgstr "Park"
+
+#: ../TabletopClub/skyboxes/Park_Winter:1
+msgid "Park Winter"
+msgstr "Park på vintern"
+
+#: ../TabletopClub/skyboxes/Path:1
+msgid "Path"
+msgstr "Stig"
+
+#: ../TabletopClub/skyboxes/Space:1
+msgid "Space"
+msgstr "Rymden"
+
+#: ../TabletopClub/skyboxes/Tantolunden:1
+msgid "Tantolunden"
+msgstr "Tantolunden"
+
+#: ../TabletopClub/skyboxes/Vasa:1
+msgid "Vasa"
+msgstr "Vasa"
+
+#: ../TabletopClub/sounds/Alarm:1
+msgid "Alarm"
+msgstr "Larm"
+
+#: ../TabletopClub/sounds/Alarm:2
+msgid "An alarm for alarming situations."
+msgstr "Ett larm för alarmerande situationer."
+
+#: ../TabletopClub/speakers/Gramophone:1
+msgid "Gramophone"
+msgstr "Grammofon"
+
+#: ../TabletopClub/speakers/Gramophone:2
+msgid "A low-poly vintage gramophone."
+msgstr "En gammaldags grammofon med få polygoner."
+
+#: ../TabletopClub/tables/Picnic_Bench:1
+msgid "Picnic Bench"
+msgstr "Picknickbord"
+
+#: ../TabletopClub/tables/Table:1
+msgid "Table"
+msgstr "Bord"
+
+#: ../TabletopClub/templates/Blank_Page:1
+msgid "Blank Page"
+msgstr "Tom sida"
+
+#: ../TabletopClub/templates/Blank_Page:2
+msgid "There's nothing here..."
+msgstr "Det finns ingenting här…"
+
+#: ../TabletopClub/templates/Score_Card:1
+msgid "Score Card"
+msgstr "Poängkort"
+
+#: ../TabletopClub/templates/Score_Card:2
+msgid "A generic score card for up to 10 players."
+msgstr "Ett allmänt poängkort för upp till 10 spelare."
+
+#: ../TabletopClub/timers/Radio:1
+msgid "Radio"
+msgstr "Radio"
+
+#: ../TabletopClub/timers/Radio:2
+msgid "An old radio from a bygone era."
+msgstr "En gammal radio från en svunnen tid."
+
+#: ../TabletopClub/tokens/cube/Blue:1
+msgid "Blue"
+msgstr "Blå"
+
+#: ../TabletopClub/tokens/cube/Blue:2
+msgid "A blue token."
+msgstr "En blå spelmark."
+
+#: ../TabletopClub/tokens/cube/Brown:1
+msgid "Brown"
+msgstr "Brun"
+
+#: ../TabletopClub/tokens/cube/Brown:2
+msgid "A brown token."
+msgstr "En brun spelmark."
+
+#: ../TabletopClub/tokens/cube/Cyan:1
+msgid "Cyan"
+msgstr "Cyan"
+
+#: ../TabletopClub/tokens/cube/Cyan:2
+msgid "A cyan token."
+msgstr "En cyan spelmark."
+
+#: ../TabletopClub/tokens/cube/Domino_0-0:1
+msgid "Domino 0-0"
+msgstr "Domino 0-0"
+
+#: ../TabletopClub/tokens/cube/Domino_0-1:1
+msgid "Domino 0-1"
+msgstr "Domino 0-1"
+
+#: ../TabletopClub/tokens/cube/Domino_0-2:1
+msgid "Domino 0-2"
+msgstr "Domino 0-2"
+
+#: ../TabletopClub/tokens/cube/Domino_0-3:1
+msgid "Domino 0-3"
+msgstr "Domino 0-3"
+
+#: ../TabletopClub/tokens/cube/Domino_0-4:1
+msgid "Domino 0-4"
+msgstr "Domino 0-4"
+
+#: ../TabletopClub/tokens/cube/Domino_0-5:1
+msgid "Domino 0-5"
+msgstr "Domino 0-5"
+
+#: ../TabletopClub/tokens/cube/Domino_0-6:1
+msgid "Domino 0-6"
+msgstr "Domino 0-6"
+
+#: ../TabletopClub/tokens/cube/Domino_1-1:1
+msgid "Domino 1-1"
+msgstr "Domino 1-1"
+
+#: ../TabletopClub/tokens/cube/Domino_1-2:1
+msgid "Domino 1-2"
+msgstr "Domino 1-2"
+
+#: ../TabletopClub/tokens/cube/Domino_1-3:1
+msgid "Domino 1-3"
+msgstr "Domino 1-3"
+
+#: ../TabletopClub/tokens/cube/Domino_1-4:1
+msgid "Domino 1-4"
+msgstr "Domino 1-4"
+
+#: ../TabletopClub/tokens/cube/Domino_1-5:1
+msgid "Domino 1-5"
+msgstr "Domino 1-5"
+
+#: ../TabletopClub/tokens/cube/Domino_1-6:1
+msgid "Domino 1-6"
+msgstr "Domino 1-6"
+
+#: ../TabletopClub/tokens/cube/Domino_2-2:1
+msgid "Domino 2-2"
+msgstr "Domino 2-2"
+
+#: ../TabletopClub/tokens/cube/Domino_2-3:1
+msgid "Domino 2-3"
+msgstr "Domino 2-3"
+
+#: ../TabletopClub/tokens/cube/Domino_2-4:1
+msgid "Domino 2-4"
+msgstr "Domino 2-4"
+
+#: ../TabletopClub/tokens/cube/Domino_2-5:1
+msgid "Domino 2-5"
+msgstr "Domino 2-5"
+
+#: ../TabletopClub/tokens/cube/Domino_2-6:1
+msgid "Domino 2-6"
+msgstr "Domino 2-6"
+
+#: ../TabletopClub/tokens/cube/Domino_3-3:1
+msgid "Domino 3-3"
+msgstr "Domino 3-3"
+
+#: ../TabletopClub/tokens/cube/Domino_3-4:1
+msgid "Domino 3-4"
+msgstr "Domino 3-4"
+
+#: ../TabletopClub/tokens/cube/Domino_3-5:1
+msgid "Domino 3-5"
+msgstr "Domino 3-5"
+
+#: ../TabletopClub/tokens/cube/Domino_3-6:1
+msgid "Domino 3-6"
+msgstr "Domino 3-6"
+
+#: ../TabletopClub/tokens/cube/Domino_4-4:1
+msgid "Domino 4-4"
+msgstr "Domino 4-4"
+
+#: ../TabletopClub/tokens/cube/Domino_4-5:1
+msgid "Domino 4-5"
+msgstr "Domino 4-5"
+
+#: ../TabletopClub/tokens/cube/Domino_4-6:1
+msgid "Domino 4-6"
+msgstr "Domino 4-6"
+
+#: ../TabletopClub/tokens/cube/Domino_5-5:1
+msgid "Domino 5-5"
+msgstr "Domino 5-5"
+
+#: ../TabletopClub/tokens/cube/Domino_5-6:1
+msgid "Domino 5-6"
+msgstr "Domino 5-6"
+
+#: ../TabletopClub/tokens/cube/Domino_6-6:1
+msgid "Domino 6-6"
+msgstr "Domino 6-6"
+
+#: ../TabletopClub/tokens/cube/Green:1
+msgid "Green"
+msgstr "Grön"
+
+#: ../TabletopClub/tokens/cube/Green:2
+msgid "A green token."
+msgstr "En grön spelmark."
+
+#: ../TabletopClub/tokens/cube/Orange:1
+msgid "Orange"
+msgstr "Orange"
+
+#: ../TabletopClub/tokens/cube/Orange:2
+msgid "An orange token."
+msgstr "En orange spelmark."
+
+#: ../TabletopClub/tokens/cube/Pink:1
+msgid "Pink"
+msgstr "Rosa"
+
+#: ../TabletopClub/tokens/cube/Pink:2
+msgid "A pink token."
+msgstr "En rosa spelmark."
+
+#: ../TabletopClub/tokens/cube/Purple:1
+msgid "Purple"
+msgstr "Lila"
+
+#: ../TabletopClub/tokens/cube/Purple:2
+msgid "A purple token."
+msgstr "En lila spelmark."
+
+#: ../TabletopClub/tokens/cube/Red:1
+msgid "Red"
+msgstr "Röd"
+
+#: ../TabletopClub/tokens/cube/Red:2
+msgid "A red token."
+msgstr "En röd spelmark."
+
+#: ../TabletopClub/tokens/cube/White:1
+msgid "White"
+msgstr "Vit"
+
+#: ../TabletopClub/tokens/cube/White:2
+msgid "A white token."
+msgstr "En vit spelmark."
+
+#: ../TabletopClub/tokens/cube/Yellow:1
+msgid "Yellow"
+msgstr "Gul"
+
+#: ../TabletopClub/tokens/cube/Yellow:2
+msgid "A yellow token."
+msgstr "En gul spelmark."
+
+#: ../TabletopClub/tokens/cylinder/1:1
+msgid "1"
+msgstr "1"
+
+#: ../TabletopClub/tokens/cylinder/1:2 ../TabletopClub/tokens/cylinder/10:2 ../TabletopClub/tokens/cylinder/100:2 ../TabletopClub/tokens/cylinder/25:2 ../TabletopClub/tokens/cylinder/5:2 ../TabletopClub/tokens/cylinder/D:2
+msgid "A poker chip."
+msgstr "En pokermark."
+
+#: ../TabletopClub/tokens/cylinder/10:1
+msgid "10"
+msgstr "10"
+
+#: ../TabletopClub/tokens/cylinder/100:1
+msgid "100"
+msgstr "100"
+
+#: ../TabletopClub/tokens/cylinder/20_x_1_Chips:1
+msgid "20 x 1 Chips"
+msgstr "20 marker à 1"
+
+#: ../TabletopClub/tokens/cylinder/20_x_1_Chips:2
+msgid "A stack of 20 1-value chips."
+msgstr "En hög med 20 marker med värdet 1."
+
+#: ../TabletopClub/tokens/cylinder/20_x_10_Chips:1
+msgid "20 x 10 Chips"
+msgstr "20 marker à 10"
+
+#: ../TabletopClub/tokens/cylinder/20_x_10_Chips:2
+msgid "A stack of 20 10-value chips."
+msgstr "En hög med 20 marker med värdet 10."
+
+#: ../TabletopClub/tokens/cylinder/20_x_100_Chips:1
+msgid "20 x 100 Chips"
+msgstr "20 marker à 100"
+
+#: ../TabletopClub/tokens/cylinder/20_x_100_Chips:2
+msgid "A stack of 20 100-value chips."
+msgstr "En hög med 20 marker med värdet 100."
+
+#: ../TabletopClub/tokens/cylinder/20_x_25_Chips:1
+msgid "20 x 25 Chips"
+msgstr "20 marker à 25"
+
+#: ../TabletopClub/tokens/cylinder/20_x_25_Chips:2
+msgid "A stack of 20 25-value chips."
+msgstr "En hög med 20 marker med värdet 25."
+
+#: ../TabletopClub/tokens/cylinder/20_x_5_Chips:1
+msgid "20 x 5 Chips"
+msgstr "20 marker à 5"
+
+#: ../TabletopClub/tokens/cylinder/20_x_5_Chips:2
+msgid "A stack of 20 5-value chips."
+msgstr "En hög med 20 marker med värdet 5."
+
+#: ../TabletopClub/tokens/cylinder/25:1
+msgid "25"
+msgstr "25"
+
+#: ../TabletopClub/tokens/cylinder/5:1
+msgid "5"
+msgstr "5"
+
+#: ../TabletopClub/tokens/cylinder/D:1
+msgid "D"
+msgstr "D"
