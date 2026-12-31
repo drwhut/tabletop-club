@@ -177,8 +177,12 @@ func _physics_process(_delta: float) -> void:
 
 func _integrate_forces(state: PhysicsDirectBodyState3D) -> void:
 	if multiplayer.is_server():
-		pass
+		# There may be subclasses that want to enact forces on the body, this
+		# function is how that is achieved.
+		_server_custom_integrate_forces(state)
 	elif _update_server_state_flag:
+		# TODO: Do we need to do interpolation here e.g. when the physics frame
+		# rate or server update rate is lowered?
 		var rot_as_basis := Basis(_server_state_rot)
 		state.transform = Transform3D(rot_as_basis, _server_state_pos_and_vecs.x)
 		state.linear_velocity = _server_state_pos_and_vecs.y
@@ -193,6 +197,14 @@ func _integrate_forces(state: PhysicsDirectBodyState3D) -> void:
 				freeze = true
 			SyncState.STATE_FROZEN:
 				freeze = true
+
+
+## A virtual function for enacting custom forces on the body server-side.
+##
+## This is required so that subclasses do not override [member _integrate_forces]
+## which contains crucial syncing logic.
+func _server_custom_integrate_forces(_state: PhysicsDirectBodyState3D) -> void:
+	pass
 
 
 ## Get the direct state of the [RigidBody3D], ignoring any client or server

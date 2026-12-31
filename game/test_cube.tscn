@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c5cax8xdhkijt"]
 
-[ext_resource type="Script" uid="uid://b71hp7do4ijs7" path="res://objects/rigid_body_3d_sync.gd" id="1_85ml7"]
+[ext_resource type="Script" uid="uid://c7eeaaejmuwh0" path="res://objects/rigid_body_3d_float.gd" id="1_85ml7"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_pvttt"]
 
@@ -9,9 +9,9 @@
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xtv8l"]
 albedo_color = Color(1, 0.13167632, 0.19141114, 1)
 
-[node name="TestCube" type="RigidBody3D" unique_id=1904924645]
+[node name="TestCube" type="RigidBody3D" unique_id=699868194]
 script = ExtResource("1_85ml7")
-metadata/_custom_type_script = "uid://b71hp7do4ijs7"
+metadata/_custom_type_script = "uid://c7eeaaejmuwh0"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=311995380]
 shape = SubResource("BoxShape3D_pvttt")

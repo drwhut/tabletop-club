@@ -22,6 +22,15 @@ func _ready():
 				cube.position = Vector3(x, y, z)
 				cube.transform.basis = Basis.IDENTITY.rotated(Vector3.BACK, PI / 4)
 				add_child(cube)
+
+func _unhandled_input(event: InputEvent) -> void:
+	if not multiplayer.is_server():
+		return
+	
+	if event is InputEventKey:
+		var cube: RigidBody3DFloat = get_node(\"Cube-1,7,2\")
+		if event.keycode == KEY_F and event.pressed:
+			cube.server_set_floating(true, Vector3(0, 10, 10), Quaternion.IDENTITY)
 "
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_xtv8l"]
